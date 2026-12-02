@@ -11,3 +11,6 @@ python-dotenv
 langchain_openai
 langgraph
 langchain-huggingface
+pageindex
+tavily
+deepagents

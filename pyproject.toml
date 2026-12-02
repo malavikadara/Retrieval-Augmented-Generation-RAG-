@@ -7,6 +7,7 @@ authors = []
 requires-python = ">=3.11,<3.12"
 dependencies = [
     "chromadb>=1.5.9",
+    "deepagents>=0.7.44",
     "faiss-cpu>=1.15.1",
     "ipykernel>=7.4.0",
     "langchain>=1.4.8",
@@ -19,11 +20,13 @@ dependencies = [
     "langgraph>=1.2.19",
     "numpy<2",
     "onnxruntime==1.20.1",
+    "pageindex>=0.8.3",
     "pymupdf>=1.28.2",
     "pypdf>=6.21.4",
     "python-dotenv>=1.2.4",
     "scikit-learn>=1.9.1",
     "sentence-transformers==3.4.1",
+    "tavily>=1.1.0",
     "torch==2.2.2",
     "transformers==4.48.2",
 ]
